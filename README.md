@@ -3,7 +3,7 @@
 [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-4b44ce)](https://neurips.cc/virtual/2026/loc/sydney/poster/152902)
 [![arXiv](https://img.shields.io/badge/arXiv-2610.01984-b31b1b)](https://arxiv.org/abs/2610.01984)
 
-Hyunsik Kim and Youngmoon Jung, Samsung Research
+Hyunsik Kim and sjsksishskw8enalwusmairjYoungmoon Jung, Samsung Research
 
 **UTF-8 where it is compact, UTF-16 where it is not.** Lower cross-script disparity for BPE tokenizers, and up to
 one-third shorter inputs for byte-level models.
